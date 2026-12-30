@@ -44,3 +44,8 @@ jobs:
       - name: pytest
         run: uv run pytest
 
+
+# 아래 명령어 터미널에서 실행
+# git add .
+# git commit -m "ci workflow 수정"
+# git push
