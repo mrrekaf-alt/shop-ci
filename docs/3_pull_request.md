@@ -52,7 +52,7 @@ git push -u origin day18-cancel-test
 <img src="images/actions_fail.webp" width="720" alt="GitHub Actions 의 실패 로그. pytest step 의 끝에 FAILED tests/test_orders.py::test_order_stock[4-200-0] - assert 409 == 200 이 보임">
 
 - [ ] 실패한 step 의 명령을 `shop-ci` 폴더에서 실행해, 내 컴퓨터에서도 같은 실패가 나오는지 보기
-- [ ] 코드를 고쳐 다시 통과하는지 본 뒤 commit 하고 push 하기. PR 이 다시 통과합니다
+- [ ] 코드를 고쳐 다시 통과하는지 본 뒤 commit 하고 push 하기. PR 이 다시 통과합니다...
 
 로그는 끝에서부터 읽습니다.
 
